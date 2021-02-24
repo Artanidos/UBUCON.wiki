@@ -1,18 +1,23 @@
 You are able to create and load plugins to UBUCON.
-This possibility is a real amazing feature you can have, because QML is really awesome ;-)
-At the moment there is only one function that we can call on the backend.
+This possibility is a real amazing feature you can have, because QML is really awesome ;-)  
+
+At the moment there are only a few functions that we can call on from QML.
 
 ```c++
     Q_INVOKABLE QString CreateUuid();
     Q_INVOKABLE QString GetPluginDir();
 
 ```
-Where the result is stored into:
-
+There are also a couple of properties you can use in QML.  
 ```c++
+    Q_PROPERTY(QString lastError READ lastError WRITE setLastError NOTIFY lastErrorChanged)
+    Q_PROPERTY(MenuModel *menuModel READ getMenuModel CONSTANT)
+    Q_PROPERTY(QString version READ getVersion CONSTANT)
+    Q_PROPERTY(QString message READ getMessage CONSTANT)
+    Q_PROPERTY(bool writepermission READ getWritepermission CONSTANT)
 
-backend.result
 ```
+
 Let us know if you require more native methods.
 
 To create a plugin you have to create a new folder under the data directory /storage/emulated/0/crowdware/shift/plugins.
