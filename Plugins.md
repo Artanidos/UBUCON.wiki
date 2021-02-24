@@ -30,7 +30,7 @@ import at.crowdware.backend 1.0
 Plugin 
 {
     title: "Diaspora"
-    source: "file:///storage/emulated/0/crowdware/shift/plugins/Diaspora/diaspora.qml"
+    source: "/Diaspora/diaspora.qml"
 }
 ```
 
@@ -45,16 +45,7 @@ import at.crowdware.backend 1.0
 Page 
 {
 	id: page
-	title: "Diaspora"
-
-	Connections
-	{
-		target: backend
-		onResultChanged: 
-		{
-			caption.text = backend.result;
-		}
-	}
+	title: "MyPlugin"
 
 	Text 
 	{	
@@ -83,7 +74,7 @@ Page
                 text: "CLICK ME"
 		Material.background: Material.Blue
 		
-		onClicked: backend.HttpGet("http://artanidosatcrowdwareat.pythonanywhere.com/")
+		onClicked: caption.text = "Button pressed"
 	}
 }
 ```
