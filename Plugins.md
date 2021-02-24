@@ -34,7 +34,7 @@ Plugin
 }
 ```
 
-The plugin itself will also be stored in a QML file. I named it diaspora.qml for this example.
+The plugin itself will also be stored in a QML file. I named it myplugin.qml for this example.
 ```qml
 import QtQuick 2.12
 import QtQuick.Layouts 1.12
