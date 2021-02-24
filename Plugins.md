@@ -29,8 +29,8 @@ import at.crowdware.backend 1.0
 
 Plugin 
 {
-    title: "Diaspora"
-    source: "/Diaspora/diaspora.qml"
+    title: "MyPlugin"
+    source: backend.GetPluginDir() + "/MyPlugin/myplugin.qml"
 }
 ```
 
@@ -53,7 +53,7 @@ Page
 		anchors.top: parent.top
 		anchors.left: parent.left
 		anchors.right: parent.right
-	   	text: "DIASPORA is a sample plugin."
+	   	text: "MyPlugin is a sample plugin."
 	   	font.pixelSize: page.height / 40
 		anchors.topMargin: page.width / 20
 		anchors.leftMargin: page.width / 10
